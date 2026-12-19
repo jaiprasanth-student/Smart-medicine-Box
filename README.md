@@ -6,9 +6,15 @@ A full-stack medicine reminder and dose-tracking application with a responsive R
 
 ## Download the complete project
 
-**[Download the complete source-code ZIP](./MediMate_GitHub_Ready.zip)** — includes the React frontend, Express backend, SQLite modules, Android configuration, API and architecture documentation, GitHub setup guide, and editable project report.
+The complete source archive is prepared as a separate download in the project handoff. To add that binary ZIP to this repository, place `Smart_Medicine_Box_Full_Project.zip` in the repository root and run:
 
-The editable report is also included inside the ZIP at `docs/MediMate_Full_Project_Report.docx`.
+```bash
+git add Smart_Medicine_Box_Full_Project.zip
+git commit -m "Add complete project source archive"
+git push
+```
+
+The ZIP package includes the React frontend, Express backend, SQLite modules, Android configuration, API and architecture documentation, GitHub setup guide, and a Markdown project report.
 
 ## Features
 
