@@ -1,0 +1,12 @@
+import 'dotenv/config';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import express from 'express';
+import {app} from './app.js';
+import './db.js';
+const port=Number(process.env.PORT||4000);
+const here=path.dirname(fileURLToPath(import.meta.url));
+const dist=path.resolve(here,'../../client/dist');
+app.use(express.static(dist));
+app.get('*',(req,res,next)=>{if(req.path.startsWith('/api/'))return next();res.sendFile(path.join(dist,'index.html'),e=>{if(e)next();});});
+app.listen(port,()=>console.log('MediMate API listening on port '+port));

@@ -1,0 +1,12 @@
+{
+  "name": "MediMate Smart Medicine Reminder",
+  "short_name": "MediMate",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#f4f7fb",
+  "description": "Medicine schedule and dose tracking application.",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

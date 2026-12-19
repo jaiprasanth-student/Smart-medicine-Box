@@ -1,0 +1,16 @@
+{
+  "name": "medimate-smart-medicine-box",
+  "private": true,
+  "type": "module",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
+    "build": "npm run build --workspace=client",
+    "start": "npm start --workspace=server",
+    "test": "npm test --workspace=server",
+    "android:add": "npm run android:add --workspace=client",
+    "android:sync": "npm run android:sync --workspace=client",
+    "android:open": "npm run android:open --workspace=client"
+  },
+  "devDependencies": {"concurrently":"^9.1.0"}
+}
